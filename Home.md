@@ -62,7 +62,9 @@
 
 •[Scenes]フォルダーを開く
 
-•[Main]の名前でシーンを保存画面のサイズを設定•[Edit]>[Project Settings]>[Player]
+•[Main]の名前でシーンを保存画面のサイズを設定
+
+•[Edit]>[Project Settings]>[Player]
 
 •[Resolution and Presentation]欄を開いて、[Default Is Full Screen]のチェックを外す
 
